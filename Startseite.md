@@ -1,3 +1,7 @@
-Welcome to the Produktfinder wiki!
+## Produktfinder Wiki
 
-[Methoden](API---Methoden)
+* [`GET /produkte`](API---Methoden)
+* [`GET /produkte`](API---Methoden)
+* [`GET /produkte`](API---Methoden)
+* [`GET /produkte`](API---Methoden)
+* [`GET /produkte`](API---Methoden)
