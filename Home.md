@@ -1,1 +1,1 @@
-Welcome to the Produktfinder wiki!
+Willkommen im Produktfinder Wiki.
