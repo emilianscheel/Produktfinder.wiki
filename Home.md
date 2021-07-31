@@ -4,8 +4,11 @@ Willkommen im Produktfinder Wiki.
 
 * [Loslegen](Loslegen)
 * [Installation](Installation)
-
-## Json-Api
-
 * [Methoden](_Sidebar)
+
+## Funktionsweise
+
+* [Filter-Tags](Filter)
+
+
 
