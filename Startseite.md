@@ -1,3 +1,3 @@
 Welcome to the Produktfinder wiki!
 
-[Methoden](API Methoden)
+[Methoden](API---Methoden)
