@@ -4,7 +4,7 @@ Willkommen im Produktfinder Wiki.
 
 * [Loslegen](Loslegen)
 * [Installation](Installation)
-* [Methoden](_Sidebar)
+* [Methoden]()
 
 ## Funktionsweise
 
