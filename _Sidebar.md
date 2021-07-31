@@ -2,7 +2,7 @@
 * [`POST /produkte`](POST---produkte)
 * [`POST /merkliste`](POST---merkliste)
 
-##### Authentifizierung
+### Authentifizierung
 
 * [`POST /signup`](POST---signup)
 * [`POST /signin`](POST---signin)
